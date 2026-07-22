@@ -50,3 +50,10 @@ git clone https://github.com/mertgms/Jobs-Analysis.git
 ## 📄 License
 
 This project is for educational and portfolio purposes.
+## 📂 Dataset
+
+This project uses the **Data Jobs** dataset from Luke Barousse's SQL course.
+
+The dataset is **not included** in this repository due to licensing/copyright considerations.
+
+You can download it from the course resources and import the CSV files into PostgreSQL before running the SQL scripts.
